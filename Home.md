@@ -20,4 +20,4 @@ The goal of this project is to provide the fastest, most keyboard-centric way to
 * [[Contributing to PyNotes AI]]
 
 > [!NOTE]
-> For the main project overview and basic setup, please see the [README file on the main repository page](https://github.com/YOUR_USERNAME/PyNotesAI).
+> For the main project overview and basic setup, please see the [README file on the main repository page](https://github.com/topothemorn/PyNotesAI).
