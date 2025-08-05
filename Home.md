@@ -18,6 +18,8 @@ The goal of this project is to provide the fastest, most keyboard-centric way to
 * [[Keybinding Cheatsheet]]
 * [[Troubleshooting & FAQ]]
 * [[Contributing to PyNotes AI]]
+* [[Roadmap]]
+* [[Known Bugs & Work in Progress]]
 
 > [!NOTE]
 > For the main project overview and basic setup, please see the [README file on the main repository page](https://github.com/topothemorn/PyNotesAI).
